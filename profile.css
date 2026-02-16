@@ -1,0 +1,369 @@
+/* מרח סח 214295677
+נגם שלאעטה 325219012
+עלי סבע 323087171 */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: "Bree Serif", serif;
+
+  /* background pattern */
+  background-image: url("./background.jpg");
+  background-repeat: repeat;
+  background-attachment: fixed;
+  background-position: top left;
+}
+
+/* =========================
+   PAGE WRAPPER
+   ========================= */
+.page {
+  width: 80%;
+  margin: 3% auto;
+  background: rgba(255, 255, 255, 0.2); 
+  box-shadow: 0 10px 10px 10px rgba(0,0,0,0.2);
+  overflow: hidden; 
+}
+
+/* Make content readable while keeping page opacity requirement */
+.content-block {
+  padding: 2% 5%;
+  background: #ffffff;
+}
+
+/* =========================
+   BANNER 
+   ========================= */
+.banner-outer {
+  height: 350px;
+  background-image: url("./banner.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.banner-inner {
+  position: relative;
+  height: 100%;
+  margin-left: 2%;
+}
+
+.profile-pic {
+  background: #ffffff;
+  width: 200px;
+  height: 200px;
+  border: 10px solid #ffffff;
+  border-radius: 50%;
+  object-fit: cover;
+
+  position: absolute;
+  top: 70%;
+  left: -2%;
+  z-index: 3;
+}
+
+/* =========================
+   MAIN TITLE 
+   ========================= */
+.main-title {
+  background: #ffffff;
+  font-family: "Bree Serif", serif;
+  text-align: center;
+  font-size: 3vw;
+
+  
+  margin: 0;
+  padding-top: 100px;  
+  padding-bottom: 18px;
+
+  text-shadow: 3px 3px 1px #999999;
+  position: relative;
+  z-index: 2;
+}
+
+/* =========================
+   SECTION TITLES
+   ========================= */
+.section-title {
+  font-family: "Bree Serif", serif;
+  font-weight: 400;
+  margin: 0 0 14px 0;
+}
+
+/* Endorsement + Friends title requirements */
+.endorsement .section-title,
+.friends .section-title {
+  text-transform: uppercase;
+  font-size: 2.5vw;
+  text-align: center;
+  margin-bottom: 20px;
+  margin-right: 400px; 
+}
+
+/* Info title  */
+/* .info .section-title  */
+
+.info .section-title {
+  font-size: 18vw;
+}
+
+/* =========================
+   GENERIC TWO-COLUMN BLOCK 
+   ========================= */
+.block {
+  display: grid;
+  grid-template-columns: 55% 45%;
+  gap: 0;
+  align-items: start;
+}
+
+.text {
+  padding-right: 20px;
+  min-width: 0;
+  font-size: 22px; 
+}
+
+.media {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.media img {
+  display: block;
+  height: auto;
+}
+
+/* =========================
+   INFO SECTION 
+   ========================= */
+.info {
+  background: #ffffff; 
+}
+
+.banner,
+.banner-outer,
+.banner-inner {
+  background-color: transparent;
+}
+
+.banner + .main-title {
+  background: #ffffff;
+}
+
+.info .media {
+  background: #ffffff;
+  min-height: 520px;
+}
+
+.info .media img {
+  width: auto;
+  max-width: 90%;
+  max-height: 520px;
+  margin-top: 150px;
+}
+
+/* =========================
+   INFO TWO-COLUMN TABLE 
+   ========================= */
+.info-two-col {
+  display: grid;
+  grid-template-columns: 220px 1fr; 
+  column-gap: 40px;
+  row-gap: 22px;
+  margin-top: 18px;
+  align-items: start;
+  font-size: 22px; 
+}
+
+.info-two-col .label {
+  font-weight: 700;
+  font-size: 22px; 
+}
+
+.info-two-col .value {
+  min-width: 0;
+  font-size: 22px; 
+}
+
+.info-two-col .value p {
+  margin: 0 0 6px 0; 
+  font-size: 22px; 
+}
+
+.siblings-list {
+  margin: 0;
+  padding-left: 18px; 
+}
+
+/* =========================
+   ENDORSEMENT SECTION
+   ========================= */
+.endorsement {
+  background-image: url("./clouds.webp");
+  background-repeat: repeat;
+}
+
+.endorsement .block {
+  grid-template-columns: 45% 55%;
+}
+
+.endorsement .media {
+  order: 1;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.endorsement .media img {
+  margin-top: 350px;
+}
+
+
+.endorsement .text {
+  order: 2; 
+}
+
+.endorsement-card {
+  background: #ffffff;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-left: 10px solid #cccaca;
+  max-width: 520px;
+  text-align: center;
+}
+
+.endorsement-card hr {
+  width: 40%;
+  margin: 10px 0 6px 0;
+}
+
+.endorsement-card span {
+  font-family: "Bree Serif", serif;
+  display: block;
+  text-align: center;
+}
+
+/* =========================
+   FRIENDS 
+   ========================= */
+
+.friends .section-title {
+  text-align: left;
+  margin-left: 400px;
+  white-space: nowrap;
+  
+}
+
+.friends-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  justify-items: center;
+  margin-top: 30px;
+}
+
+.friends-row img {
+  width: 180px;
+  height: 260px;
+  padding: 10px;
+  object-fit: cover;
+  display: block;
+}
+
+/* =========================
+   FOOTER
+   ========================= */
+.footer {
+  background-color: #f5b5b5;   
+  color: #000;
+  text-align: center;         
+  padding: 10px;             
+  font-weight: bold;
+}
+
+
+/* =========================
+   MOBILE
+   ========================= */
+@media (max-width: 768px) {
+
+  .page {
+    width: 95%;
+    margin: 10px auto;
+  }
+
+  .main-title {
+    font-size: 8vw;
+    padding-top: 110px; 
+  }
+
+  .endorsement .section-title,
+  .friends .section-title,
+  .info .section-title {
+    font-size: 6vw;
+  }
+
+  .block {
+    grid-template-columns: 1fr;
+  }
+
+  .text {
+    order: 1;
+    padding-right: 0;
+  }
+
+  .media {
+    order: 2;
+  }
+
+  .info-two-col {
+    grid-template-columns: 1fr;
+  }
+
+  .friends-row {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .friends-row img{
+    width: 150px;
+    height: 220px;
+  }
+
+  .media img{
+    width: 90%;
+    max-width: 420px;
+    height: auto;
+  }
+  .endorsement .block {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .endorsement .text {
+    order: 1;
+  }
+
+  .endorsement .media {
+    order: 2;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .endorsement .media img {
+    margin-top: 0;
+  }
+
+  .endorsement .section-title {
+    margin-right: 0;
+    text-align: center;
+  }
+}
